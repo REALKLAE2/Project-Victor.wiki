@@ -5,11 +5,11 @@
 | Cluster-C | Oversubscribed | ${\color{lightgreen}\textbf{LOW}}$ |
 | Cluster-D | Idle Backup | ${\color{gray}\textbf{NONE}}$ |
 
-|User|Discription|Importantance|
+|User|User Story / Discription|Importantance|
 |--|--|--|
-|Student|I want to access math modules from home|${\color{red}\textbf{HIGH}}$
-|||
-|||
+|Student|I want to access math modules from home, So i can spend extra time outside of class on my math tasks|${\color{red}\textbf{HIGH}}$
+|Student|I want an easy way to learn my math modules, so i can get good grades|${\color{red}\textbf{HIGH}}$
+|Student|I want to keep track of my progress, So i am not repeating modules i've already learnt|${\color{red}\textbf{HIGH}}$
 |||
 |||
 |||
