@@ -2,10 +2,6 @@
 ---
 ### *This page will be updated based on the preferences.md in the `code` area. Please add additional in the `code` section rather than the wiki, for consistency*
 ---
-| Cluster-A | Static Tier 1 | ${\color{red}\textbf{HIGH}}$ |
-| Cluster-B | Dynamic Scaling | ${\color{orange}\textbf{MEDIUM}}$ |
-| Cluster-C | Oversubscribed | ${\color{lightgreen}\textbf{LOW}}$ |
-| Cluster-D | Idle Backup | ${\color{gray}\textbf{NONE}}$ |
 |As a...  |I want to...  |So that / because...| Priority |
 ---
 |--|--|--|--|
